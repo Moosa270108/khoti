@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cristiano Ronaldo & Real Madrid – Superavancerad sida</title>
+
+    <!-- Länk till din CSS -->
+    <link rel="stylesheet" href="t.css" />
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- ============================================================= -->
+    <!-- TOP BAR / TEMA-KNAPP                                         -->
+    <!-- ============================================================= -->
+    <div class="top-bar">
+        <button class="theme-toggle" id="themeToggle" aria-label="Byt tema">
+            🌙 Mörkt läge
+        </button>
+        <span class="top-bar-info">
+            Cristiano Ronaldo & Real Madrid – interaktiv infosida med highlights, galleri och statistik
+        </span>
+    </div>
+
+    <!-- ============================================================= -->
+    <!-- HEADER / NAVIGATION                                          -->
+    <!-- ============================================================= -->
+    <header class="main-header">
+        <div class="logo-title">
+            <div class="crest">
+                <!-- Din egen logga -->
+                <img src="real1.png" alt="Real Madrid logga" />
+            </div>
+            <div>
+                <h1>Cristiano Ronaldo & Real Madrid</h1>
+                <p class="subtitle">
+                    Historia, rekord, highlights, Santiago Bernabéu och mycket mer – allt på en sida.
+                </p>
+            </div>
+        </div>
+
+        <nav class="main-nav" aria-label="Huvudnavigation">
+            <ul>
+                <li><a href="#ronaldo">Cristiano Ronaldo</a></li>
+                <li><a href="#real-madrid">Real Madrid</a></li>
+                <li><a href="#bernabeu">Santiago Bernabéu</a></li>
+                <li><a href="#meriter">Meriter & Statistik</a></li>
+                <li><a href="#highlights">Highlights & Länkar</a></li>
+                <li><a href="#galleri">Bildgalleri</a></li>
+                <li><a href="#faq">Frågor & svar</a></li>
+                <li><a href="#kontakt">Om sidan</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ============================================================= -->
+    <!-- HERO-SEKTION                                                 -->
+    <!-- ============================================================= -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Från Madeira till kung av Madrid</h2>
+            <p>
+                Cristiano Ronaldo gick från en liten ö i Portugal till att bli en levande legend i
+                Real Madrid. På den här sidan kan du läsa om hans resa, klubbens historia, se highlights
+                och utforska bilder från Santiago Bernabéu.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn primary" data-scroll-to="#ronaldo">
+                    Läs om Ronaldo
+                </button>
+                <button class="btn ghost" data-scroll-to="#real-madrid">
+                    Upptäck Real Madrid
+                </button>
+                <button class="btn ghost" data-scroll-to="#highlights">
+                    Gå direkt till highlights
+                </button>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <!-- Din egen bild på Ronaldo -->
+            <img src="r.jpg" alt="Cristiano Ronaldo i Real Madrid" />
+        </div>
+    </section>
+
+    <!-- ============================================================= -->
+    <!-- MAIN-CONTENT                                                 -->
+    <!-- ============================================================= -->
+    <main>
+
+        <!-- ========================================================= -->
+        <!-- SEKTION: CRISTIANO RONALDO                               -->
+        <!-- ========================================================= -->
+        <section id="ronaldo" class="section section-ronaldo">
+            <div class="section-header">
+                <h2>Cristiano Ronaldo</h2>
+                <p>Bakgrund, spelstil, utveckling och tid i Real Madrid.</p>
+            </div>
+
+            <div class="grid two-columns">
+                <!-- Vänster kolumn: text -->
+                <article class="card">
+                    <h3>Uppväxt & tidig karriär</h3>
+                    <p>
+                        Cristiano Ronaldo föddes den 5 februari 1985 på ön Madeira i Portugal.
+                        Redan som liten älskade han att spela fotboll på gatorna och planerna i sitt
+                        kvarter. Han började i lokala klubbar, och hans talang gjorde att han snabbt
+                        stack ut jämfört med andra barn i samma ålder.
+                    </p>
+                    <p>
+                        Som tonåring flyttade han till Lissabon för att spela i Sporting Lissabon.
+                        Där utvecklades han både fysiskt och tekniskt, och hans fart, dribblingar
+                        och skottkraft började synas på allvar. Det dröjde inte länge innan scouter
+                        från stora klubbar i Europa började följa honom.
+                    </p>
+                    <p>
+                        Manchester United värvade honom 2003, och där vann han flera titlar och
+                        utvecklades till en av världens bästa spelare. Men det var i Real Madrid
+                        som han verkligen blev en ikon.
+                    </p>
+                </article>
+
+                <!-- Höger kolumn: egenskaper + bild -->
+                <article class="card highlight">
+                    <h3>Spelstil & egenskaper</h3>
+                    <ul class="feature-list">
+                        <li><span>⚡</span> Extrem snabbhet och acceleration med och utan boll.</li>
+                        <li><span>🎯</span> Klinisk avslutare med båda fötterna och ett starkt huvudspel.</li>
+                        <li><span>💪</span> Imponerande fysik, styrka och spänst tack vare hård träning.</li>
+                        <li><span>🔥</span> Vinnarskalle och mentalitet som alltid siktar på att vara bäst.</li>
+                        <li><span>📈</span> Hela tiden fokus på att utvecklas, även efter många titlar.</li>
+                    </ul>
+                    <p>
+                        Ronaldo är känd för sin disciplin: extra träningar, noggrann kost och
+                        återhämtning. Det är en stor del av förklaringen till att han har hållit en
+                        så hög nivå under så många år.
+                    </p>
+
+                    <figure class="card" style="margin-top: 10px;">
+                        <!-- Extern bild på Ronaldo i Real Madrid (via URL) -->
+                        <img
+                            src="https://getwallpapers.com/wallpaper/full/c/3/6/628854.jpg"
+                            alt="Cristiano Ronaldo jubel i Real Madrid"
+                            style="width: 100%; height: auto; border-radius: 12px;"
+                        />
+                        <figcaption style="font-size: 0.8rem; color: #ccc;">
+                            Exempelbild: Ronaldo firar ett mål i Real Madrid-tröjan (extern URL).
+                        </figcaption>
+                    </figure>
+                </article>
+            </div>
+
+            <!-- Tidslinje för karriären -->
+            <div class="timeline">
+                <h3>Karriär i korthet</h3>
+                <div class="timeline-items">
+                    <div class="timeline-item">
+                        <span class="year">2003–2009</span>
+                        <h4>Manchester United</h4>
+                        <p>
+                            Vann ligatitlar, Champions League och sin första Ballon d'Or. Blev en
+                            superstjärna på Old Trafford.
+                        </p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="year">2009–2018</span>
+                        <h4>Real Madrid</h4>
+                        <p>
+                            Skrev historia med över 450 mål på 438 matcher, flera Champions League-titlar
+                            och status som klubbikon.
+                        </p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="year">2018–2021</span>
+                        <h4>Juventus</h4>
+                        <p>
+                            Fortsatte göra mål i Serie A och vann ligatitlar i Italien samtidigt som
+                            han slog nya rekord.
+                        </p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="year">2021–</span>
+                        <h4>Senare klubbar & landslaget</h4>
+                        <p>
+                            Ronaldo har fortsatt karriären i andra klubbar samtidigt som han slagit
+                            rekord med Portugals landslag.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SEKTION: REAL MADRID                                      -->
+        <!-- ========================================================= -->
+        <section id="real-madrid" class="section section-real">
+            <div class="section-header">
+                <h2>Real Madrid CF</h2>
+                <p>En av världens mest framgångsrika och kända fotbollsklubbar.</p>
+            </div>
+
+            <div class="grid two-columns">
+                <!-- Klubbens historia -->
+                <article class="card">
+                    <h3>Klubbens historia</h3>
+                    <p>
+                        Real Madrid grundades 1902 i Madrid, Spanien. Klubben har under mer än ett sekel
+                        byggt upp en historia fylld av ligatitlar, cuptitlar och europeiska triumfer.
+                    </p>
+                    <p>
+                        Klubben spelar sina hemmamatcher på Santiago Bernabéu, en arena som genom åren
+                        varit värd för otaliga klassiska matcher, finaler och galna vändningar.
+                    </p>
+                    <p>
+                        Real Madrid är känd för att alltid satsa på att vinna – både i Spanien och i
+                        Champions League. Klubbens identitet är starkt kopplad till begrepp som
+                        <em>“La Decima”</em>, <em>“Galácticos”</em> och ständigt nya stjärnvärvningar.
+                    </p>
+                </article>
+
+                <!-- Legendarer + logga -->
+                <article class="card">
+                    <h3>Legendariska spelare</h3>
+                    <ul class="player-list">
+                        <li>Cristiano Ronaldo</li>
+                        <li>Alfredo Di Stéfano</li>
+                        <li>Raúl</li>
+                        <li>Zinedine Zidane</li>
+                        <li>Sergio Ramos</li>
+                        <li>Iker Casillas</li>
+                    </ul>
+                    <p>
+                        Real Madrid har alltid haft en speciell dragningskraft på världsstjärnor.
+                        Pressen är enorm, men vinsterna och framgångarna gör klubben unik.
+                    </p>
+
+                    <figure class="card" style="margin-top: 10px;">
+                        <!-- Samma lokala logga som i headern -->
+                        <img
+                            src="real1.png"
+                            alt="Real Madrid klubbmärke"
+                            style="width: 60%; height: auto; margin: 0 auto; display: block;"
+                        />
+                        <figcaption style="font-size: 0.8rem; color: #ccc; text-align: center;">
+                            Real Madrids klassiska klubbmärke.
+                        </figcaption>
+                    </figure>
+                </article>
+            </div>
+
+            <!-- Motto / nyhetslänk -->
+            <div class="club-motto card">
+                <h3>Hala Madrid!</h3>
+                <p>
+                    Klubbens motto “Hala Madrid” används av fansen som en sorts kampsång. Det representerar
+                    stolthet, passion och tro på laget – i med- och motgång.
+                </p>
+                <p>
+                    Vill du läsa färska nyheter om Real Madrid på svenska kan du besöka Aftonbladets tagg-sida:
+                </p>
+                <p>
+                    <a
+                        class="btn link"
+                        href="https://www.aftonbladet.se/tagg/real-madrid-cf"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Senaste nyheter om Real Madrid (Aftonbladet)
+                    </a>
+                </p>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SEKTION: SANTIAGO BERNABÉU                               -->
+        <!-- ========================================================= -->
+        <section id="bernabeu" class="section section-bernabeu">
+            <div class="section-header">
+                <h2>Santiago Bernabéu / Bernabéu</h2>
+                <p>Real Madrids klassiska hemmaarena – nu moderniserad och ombyggd.</p>
+            </div>
+
+            <div class="grid two-columns">
+                <!-- Arena-info -->
+                <article class="card">
+                    <h3>Arenan i korthet</h3>
+                    <p>
+                        Bernabéu ligger i norra Madrid och har varit Real Madrids hem sedan 1947.
+                        Arenan har byggts om och moderniserats flera gånger, senast under 2020-talet,
+                        med ett modernt tak, ny fasad och avancerad teknik.
+                    </p>
+                    <p>
+                        Kapaciteten ligger på över 80 000 åskådare och arenan har varit värd för
+                        Champions League-finaler, EM-final, VM-final och många andra stora matcher.
+                    </p>
+                    <p>
+                        Den nya versionen av arenan kan dessutom användas för konserter, events och
+                        andra sporter. Gräsmattan kan sänkas och förvaras under mark för att skyddas.
+                    </p>
+                </article>
+
+                <!-- Arena-bilder (extern URL + lokal om du vill byta) -->
+                <article class="card">
+                    <h3>Bernabéu i bilder</h3>
+
+                    <figure class="card" style="margin-bottom: 10px;">
+                        <!-- Wikimedia Commons-bild på arenans framsida -->
+                        <img
+                            src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Santiago_Bernabeu_Stadium_Front.jpg"
+                            alt="Framsidan av Santiago Bernabéu Stadium i Madrid"
+                            style="width: 100%; height: auto; border-radius: 12px;"
+                        />
+                        <figcaption style="font-size: 0.8rem; color: #ccc;">
+                            Santiago Bernabéu Stadium – framsidan (bild från Wikimedia Commons).
+                        </figcaption>
+                    </figure>
+
+                    <figure class="card">
+                        <!-- Ännu en extern bild (om du vill byta till egen fil, ändra src) -->
+                        <img
+                            src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Madrid_Santiago_Bernab%C3%A9u_Stadium_1.jpg"
+                            alt="Santiago Bernabéu Stadium vy"
+                            style="width: 100%; height: auto; border-radius: 12px;"
+                        />
+                        <figcaption style="font-size: 0.8rem; color: #ccc;">
+                            En annan vinkel på Bernabéu (bild från Wikimedia Commons).
+                        </figcaption>
+                    </figure>
+                </article>
+            </div>
+
+            <!-- Enkel tabell med fakta -->
+            <article class="card" style="margin-top: 16px;">
+                <h3>Fakta om Bernabéu</h3>
+                <p style="font-size: 0.9rem; color: #ccc;">
+                    Nedan är några grundfakta om arenan. Siffror kan ändras vid nya ombyggnader.
+                </p>
+
+                <div class="table-wrapper" style="overflow-x: auto;">
+                    <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem;">
+                        <thead>
+                            <tr>
+                                <th style="text-align: left; padding: 6px; border-bottom: 1px solid rgba(255,255,255,0.1);">
+                                    Egenskap
+                                </th>
+                                <th style="text-align: left; padding: 6px; border-bottom: 1px solid rgba(255,255,255,0.1);">
+                                    Värde (ungefärligt)
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td style="padding: 6px;">Plats</td>
+                                <td style="padding: 6px;">Madrid, Spanien</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 6px;">Invigd</td>
+                                <td style="padding: 6px;">1947</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 6px;">Kapacitet</td>
+                                <td style="padding: 6px;">Ca 83 000 åskådare</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 6px;">Hemma­lag</td>
+                                <td style="padding: 6px;">Real Madrid CF</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 6px;">Stora matcher</td>
+                                <td style="padding: 6px;">
+                                    Flera Champions League-finaler, EM-final 1964, VM-final 1982 m.m.
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 6px;">Särskilt</td>
+                                <td style="padding: 6px;">
+                                    Nytt modernt tak, kan användas för konserter och andra events.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </article>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SEKTION: MERITER & STATISTIK                              -->
+        <!-- ========================================================= -->
+        <section id="meriter" class="section section-stats">
+            <div class="section-header">
+                <h2>Meriter & Statistik (Ronaldo i Real Madrid)</h2>
+                <p>
+                    Nedan ser du ungefärliga siffror för Ronaldos rekordtid i Real Madrid och några stora titlar.
+                    Siffrorna animeras med JavaScript när du skrollar hit.
+                </p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-label">Matcher (Real Madrid)</span>
+                    <span class="stat-value" data-target="438">0</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">Mål (Real Madrid)</span>
+                    <span class="stat-value" data-target="450">0</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">Champions League-titlar</span>
+                    <span class="stat-value" data-target="4">0</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">Ballon d'Or (totalt)</span>
+                    <span class="stat-value" data-target="5">0</span>
+                </div>
+            </div>
+
+            <p class="stats-note">
+                Siffrorna är avrundade och beräknade för att ge en ungefärlig bild av Ronaldos prestationer
+                under sin tid i Real Madrid och i karriären som helhet.
+            </p>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SEKTION: HIGHLIGHTS & LÄNKAR                              -->
+        <!-- ========================================================= -->
+        <section id="highlights" class="section section-media">
+            <div class="section-header">
+                <h2>Highlights & Länkar</h2>
+                <p>
+                    Här finns klickbara länkar till YouTube-highlights, både för Ronaldo och Real Madrid som klubb.
+                </p>
+            </div>
+
+            <div class="media-grid">
+                <!-- Kort 1: Ronaldo highlights -->
+                <article class="card">
+                    <h3>Ronaldo – mål & magi i Real Madrid</h3>
+                    <p>
+                        Nedan finns några YouTube-länkar (externa) med highlights på Cristiano Ronaldo
+                        i Real Madrid. Länkarna öppnas i en ny flik.
+                    </p>
+
+                    <ul style="font-size: 0.9rem; padding-left: 18px;">
+                        <li>
+                            <a
+                                href="https://www.youtube.com/watch?v=0iALedwOIJQ"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Prime Cristiano Ronaldo Legendary Goals – Real Madrid (YouTube)
+                            </a>
+                        </li>
+                        <li>
+                            <a
+                                href="https://www.youtube.com/watch?v=5hFd6zGkxLE"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Thank You, Cristiano Ronaldo – Real Madrid Official Video
+                            </a>
+                        </li>
+                        <li>
+                            <a
+                                href="https://www.youtube.com/watch?v=XUpidRtkXjs"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Real Madrid 9–1 Granada (Ronaldo gör 5 mål!) – Highlights
+                            </a>
+                        </li>
+                    </ul>
+
+                    <p style="font-size: 0.8rem; color: #ccc;">
+                        Om någon länk inte fungerar (t.ex. blockad i skolan) kan du byta ut
+                        <code>href</code>-adressen till en annan YouTube-video.
+                    </p>
+                </article>
+
+                <!-- Kort 2: Real Madrid kanal -->
+                <article class="card">
+                    <h3>Real Madrids officiella kanal & playlists</h3>
+                    <p>
+                        Real Madrid har en egen officiell YouTube-kanal med highlights, intervjuer,
+                        träningar och dokumentärer. Perfekt om du vill se senaste målen eller
+                        återuppleva historiska matcher.
+                    </p>
+
+                    <ul style="font-size: 0.9rem; padding-left: 18px;">
+                        <li>
+                            <a
+                                href="https://www.youtube.com/c/realmadrid/videos"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Real Madrid – officiella YouTube-videor
+                            </a>
+                        </li>
+                        <li>
+                            <a
+                                href="https://www.youtube.com/watch?v=Z01atth4Jrs"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Top 100 Real Madrid Goals of the Decade
+                            </a>
+                        </li>
+                        <li>
+                            <a
+                                href="https://www.youtube.com/watch?v=m-ba7VhLNTQ"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Greatest European Goals & Highlights – Real Madrid
+                            </a>
+                        </li>
+                    </ul>
+
+                    <p style="font-size: 0.8rem; color: #ccc;">
+                        Du kan lägga till fler länkar genom att kopiera ett <code>&lt;li&gt;</code>-element
+                        och ändra text och <code>href</code>.
+                    </p>
+                </article>
+            </div>
+
+            <!-- Extra rad med modal-video + fun facts (kopplad till ditt script.js) -->
+            <div class="media-grid" style="margin-top: 18px;">
+                <article class="card">
+                    <h3>Spela highlight-video i popup (modal)</h3>
+                    <p>
+                        Den här knappen använder JavaScript för att öppna en video i en popup-ruta
+                        (modal). Adressen sätts i <code>script.js</code>.
+                    </p>
+                    <button class="btn primary" id="openVideoModal">
+                        Spela highlight-video i popup
+                    </button>
+                    <p style="font-size: 0.8rem; color: #ccc; margin-top: 8px;">
+                        Videon som öppnas är inställd i variabeln <code>YT_URL</code> i din
+                        <code>script.js</code>-fil.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Slumpmässigt fun fact</h3>
+                    <p id="funFactText">
+                        Klicka på knappen nedan för att få ett slumpmässigt fun fact om Ronaldo
+                        eller Real Madrid.
+                    </p>
+                    <button class="btn ghost" id="newFunFact">
+                        Ny fun fact
+                    </button>
+                </article>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SEKTION: BILDGALLERI                                      -->
+        <!-- ========================================================= -->
+        <section id="galleri" class="section section-gallery">
+            <div class="section-header">
+                <h2>Bildgalleri – Ronaldo & Real Madrid</h2>
+                <p>
+                    Ett litet galleri med både dina egna bilder och externa bilder via URL. Du kan lägga till fler
+                    <code>&lt;figure&gt;</code>-element om du vill utöka galleriet.
+                </p>
+            </div>
+
+            <div class="media-grid">
+                <!-- Gallery item 1: lokal bild -->
+                <figure class="card">
+                    <img
+                        src="r.jpg"
+                        alt="Cristiano Ronaldo – lokal bild r.jpg"
+                        style="width: 100%; height: auto; border-radius: 12px;"
+                    />
+                    <figcaption style="font-size: 0.85rem; color: #ccc;">
+                        Din egen bildfil <strong>r.jpg</strong> – Cristiano Ronaldo.
+                    </figcaption>
+                </figure>
+
+                <!-- Gallery item 2: Real logga -->
+                <figure class="card">
+                    <img
+                        src="real1.png"
+                        alt="Real Madrid logga – lokal fil real1.png"
+                        style="width: 60%; height: auto; margin: 0 auto; display: block; border-radius: 12px;"
+                    />
+                    <figcaption style="font-size: 0.85rem; color: #ccc; text-align: center;">
+                        Din egen logga <strong>real1.png</strong> i galleriet.
+                    </figcaption>
+                </figure>
+
+                <!-- Gallery item 3: extern Ronaldo-bild -->
+                <figure class="card">
+                    <img
+                        src="https://getwallpapers.com/wallpaper/full/c/3/6/628854.jpg"
+                        alt="Ronaldo firar mål i Real Madrid – extern bild"
+                        style="width: 100%; height: auto; border-radius: 12px;"
+                    />
+                    <figcaption style="font-size: 0.85rem; color: #ccc;">
+                        Extern bild på Ronaldo som firar ett mål i Real Madrid-tröjan.
+                    </figcaption>
+                </figure>
+
+                <!-- Gallery item 4: Ronaldo i Manchester (annan klubb) -->
+                <figure class="card">
+                    <img
+                        src="https://getwallpapers.com/wallpaper/full/a/2/5/629948.jpg"
+                        alt="Unga Cristiano Ronaldo i Manchester United – extern bild"
+                        style="width: 100%; height: auto; border-radius: 12px;"
+                    />
+                    <figcaption style="font-size: 0.85rem; color: #ccc;">
+                        Extern bild på en yngre Cristiano Ronaldo i Manchester United – visar
+                        hans resa före Real Madrid.
+                    </figcaption>
+                </figure>
+            </div>
+
+            <article class="card" style="margin-top: 18px;">
+                <h3>Tips: lägg till fler bilder</h3>
+                <p>
+                    Vill du lägga till fler bilder? Kopiera bara ett av
+                    <code>&lt;figure&gt;</code>-blocken ovan och ändra <code>src</code> till en
+                    annan bildadress, antingen:
+                </p>
+                <ul>
+                    <li>en fil du har i samma mapp (t.ex. <code>ronaldo2.jpg</code>)</li>
+                    <li>eller en full URL till en bild på internet (t.ex. <code>https://...</code>)</li>
+                </ul>
+                <p>
+                    Tänk på att vissa sidor kan blockera hotlinking, så om en bild inte visas kan du
+                    behöva prova en annan länk eller ladda ned bilden och spara den i ditt projekt.
+                </p>
+            </article>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SEKTION: FAQ / FRÅGOR & SVAR                              -->
+        <!-- ========================================================= -->
+        <section id="faq" class="section section-faq">
+            <div class="section-header">
+                <h2>Frågor & svar (FAQ)</h2>
+                <p>
+                    Några vanliga frågor om sidan, Ronaldo och Real Madrid. Du kan själv lägga till fler
+                    <code>&lt;details&gt;</code> om du vill.
+                </p>
+            </div>
+
+            <article class="card">
+                <details open>
+                    <summary>Är alla länkar klickbara nu?</summary>
+                    <p>
+                        Ja – alla highlight-länkar är riktiga <code>&lt;a href="..."&gt;</code>-taggar
+                        med <code>target="_blank"</code> så de öppnas i en ny flik. Om någon länk ändå
+                        inte fungerar är det oftast för att videon tagits bort eller blockeras på nätverket.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Varför laddas inte vissa bilder?</summary>
+                    <p>
+                        Externa bilder med fulla URL:er kan ibland blockeras av vissa nätverk eller
+                        webbplatser (t.ex. skolans nät). I så fall kan du:
+                    </p>
+                    <ul>
+                        <li>Ladda ned bilden och spara den i samma mapp som din HTML.</li>
+                        <li>Byta <code>src</code>-attributet till din egen fil, t.ex. <code>bild3.jpg</code>.</li>
+                    </ul>
+                </details>
+
+                <details>
+                    <summary>Hur gör jag sidan ännu mer avancerad?</summary>
+                    <p>
+                        Några idéer:
+                    </p>
+                    <ul>
+                        <li>Lägg till ett filter i galleriet (t.ex. knappar “Endast Ronaldo”, “Endast arena”).</li>
+                        <li>Bygg en egen sida för bara Champions League-finaler med tabeller och tidslinje.</li>
+                        <li>Implementera ett språkbyte (svenska/engelska) med JavaScript.</li>
+                        <li>Lägg till fler interaktiva element, som quiz eller röstning om bästa mål.</li>
+                    </ul>
+                </details>
+
+                <details>
+                    <summary>Kan jag använda den här sidan som skoluppgift?</summary>
+                    <p>
+                        Ja, det här är ett bra exempel på en lite mer avancerad HTML/CSS/JS-sida. Om
+                        du vill göra den mer personlig kan du:
+                    </p>
+                    <ul>
+                        <li>Ändra texterna till dina egna ord.</li>
+                        <li>Lägga in egna bilder och källor.</li>
+                        <li>Byta färger/typsnitt i <code>t.css</code>.</li>
+                    </ul>
+                </details>
+            </article>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SEKTION: OM SIDAN / KONTAKT                               -->
+        <!-- ========================================================= -->
+        <section id="kontakt" class="section section-about">
+            <div class="section-header">
+                <h2>Om sidan</h2>
+                <p>
+                    Kort info om vem som skrivit sidan och vad den innehåller.
+                </p>
+            </div>
+
+            <article class="card">
+                <h3>Syfte & innehåll</h3>
+                <p>
+                    Den här sidan är tänkt som en kombination av:
+                </p>
+                <ul>
+                    <li>informationssida om Cristiano Ronaldo och Real Madrid</li>
+                    <li>övningsprojekt i HTML, CSS och JavaScript</li>
+                    <li>exempel på hur man kan strukturera en lite mer avancerad webbsida</li>
+                </ul>
+
+                <p>
+                    Sidan innehåller:
+                </p>
+                <ul>
+                    <li>sektioner för Ronaldo, Real Madrid och Santiago Bernabéu</li>
+                    <li>statistik som animeras med JavaScript</li>
+                    <li>en modal-popup med video</li>
+                    <li>bildgalleri med både lokala och externa bilder</li>
+                    <li>FAQ med <code>&lt;details&gt;</code> och <code>&lt;summary&gt;</code></li>
+                </ul>
+
+                <p>
+                    Du kan fritt fortsätta bygga vidare, lägga till fler sektioner, ändra designen
+                    i <code>t.css</code> och göra <code>script.js</code> ännu mer avancerad.
+                </p>
+            </article>
+        </section>
+    </main>
+
+    <!-- ============================================================= -->
+    <!-- MODAL FÖR VIDEO (ANVÄNDS AV script.js)                        -->
+    <!-- ============================================================= -->
+    <div class="modal" id="videoModal" aria-hidden="true">
+        <div class="modal-backdrop" data-close-modal></div>
+        <div class="modal-content">
+            <button class="modal-close" id="closeVideoModal" aria-label="Stäng video">
+                ✕
+            </button>
+            <div class="modal-body">
+                <iframe
+                    id="videoFrame"
+                    src=""
+                    title="Ronaldo highlights"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen
+                ></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================= -->
+    <!-- FOOTER                                                        -->
+    <!-- ============================================================= -->
+    <footer class="main-footer">
+        <p>Skrivet av Moosa Ahmad den 21 nov 2025</p>
+        <p style="margin-top: 4px; font-size: 0.8rem;">
+            Den här sidan är ett avancerat kodexempel med HTML, CSS &amp; JavaScript om Cristiano Ronaldo &amp; Real Madrid.
+        </p>
+        <button class="back-to-top" id="backToTop">
+            Till toppen ↑
+        </button>
+    </footer>
+</body>
+</html>
